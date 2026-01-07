@@ -1,6 +1,7 @@
 ---
 name: code-audit
 description: Perform a human-assisted code audit. Use when asked to audit, review architecture, document a codebase, or create technical documentation with diagrams.
+allowed-tools: Bash(mkdir:*), Read, Write, Glob, Grep
 ---
 
 # Code Audit Skill
@@ -86,7 +87,8 @@ Every audit MUST document these cross-cutting concerns:
 
 ## Phase Workflow
 
-See `workflow.md` for detailed instructions on each phase.
+See `workflow.md` for detailed instructions on each phase. 
+Use subagents/tasks for individual, isolated task execution to maintain efficient context.
 
 ### Phase 0: Initialize/Resume
 
